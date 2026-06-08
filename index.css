@@ -1,0 +1,21 @@
+.color{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.color button{
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+#reds{
+    background-color: red;
+
+}
+
+#yellows{
+    background-color: yellow;
+}
+#greens{
+    background-color: green;
+}
